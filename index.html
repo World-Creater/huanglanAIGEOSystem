@@ -25,7 +25,7 @@
 <script>
 /* 口令 → SHA-256(盐+口令) 匹配角色 → 角色页用口令派生密钥解密载荷。
    页面里只有盐和哈希，没有口令本体；载荷是密文，口令错误解不开。 */
-var ROLES = [{"role":"team","salt":"81895b60ffc887c3392d381a97e39230","hash":"3928e3d5eb9c7e9cf1281091a5612045d033bc384fddc443e4102c5ebefb91cd"},{"role":"demo","salt":"271738cfba6eb36e4b5089285597200a","hash":"2e3f11e5235b0df1384221a37f31d6e9433052e02cd61530dd661e90a699083a"},{"role":"admin","salt":"c53942873b820c94e811694f937321f3","hash":"9c42314b98d1399b57b80d755c830260ab01f30a58f163775c1fde6f0900ccd5"}];
+var ROLES = [{"role":"team","salt":"ccecd4f06ef9e9000267d87a40984894","hash":"d5fbe85d30cf6fe6495a89299591694f067c49ced987b8aa17743c2f8bbe7285"},{"role":"demo","salt":"b750e4f7eda15793ea91d39826e7bedd","hash":"ccff6281f5454bb845baec37653a3ddb5c6600011a903670b7963b5e4f7e5e31"},{"role":"admin","salt":"0a87fa5ba3b644eb545b09b147b91a6e","hash":"ed373b50d102b6e81453daf143dbc1649ec7149252c90b66d6fbbb00c23030dd"}];
 var f = document.getElementById('f'), code = document.getElementById('code'),
     btn = document.getElementById('btn'), msg = document.getElementById('msg');
 async function sha256hex(s) {
